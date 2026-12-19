@@ -15,6 +15,20 @@ The main purpose was to plan the data model, maintain referential integrity and 
 - Adding a new pet and owner, updating owner details and deleting an owner while retaining the related pet records.
 - Requirements specification and a written report documenting my original design decisions and development process.
 
+## Application screenshots
+
+### Application overview
+
+![Application overview](docs/screenshots/vetclinic-overview.png)
+
+### Pet and owner search
+
+![Pet and owner search](docs/screenshots/pet-and-owner.png)
+
+### Medical history search
+
+![Medical history search](docs/screenshots/pet-medical-history.png)
+
 ## Database design
 
 ![Database relationships, generated from the SQL schema](docs/database-relationships.png)
